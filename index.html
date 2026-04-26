@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>VibeCalc Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="calculator">
+
+  <div class="top-bar">
+    <button onclick="toggleMode()">⚡ Mode</button>
+    <button onclick="plotGraph()">📈 Graph</button>
+  </div>
+
+  
+  <input type="text" id="display" placeholder="Try: x*x or sin(x)">
+
+  <div id="history"></div>
+
+  <canvas id="graphCanvas"></canvas>
+
+  <div class="buttons" id="buttons"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
